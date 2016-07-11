@@ -1,11 +1,11 @@
 General build steps to build for your current system:
 
-    mkdir build-linux
-    cd build-linux
+    mkdir build
+    cd build
     cmake ..
     make
 
-All build-related files will go into the newly created build-linux folder.
+All build-related files will go into the newly created build folder.
 
 ## 32-bit
 
