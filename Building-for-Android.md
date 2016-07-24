@@ -3,11 +3,11 @@ to compile for. The general steps to compile are:
 
     mkdir build-android
     cd build-android
-    cmake -DCMAKE_TOOLCHAIN_FILE=../3rdparty/android-cmake/android.toolchain.cmake \
-          -DCMAKE_BUILD_TYPE=<configuration> \
-          -DANDROID_NDK=<ndk path> \
-          -DANDROID_NATIVE_API_LEVEL=<api level> \
-          -DANDROID_ABI=<abi>
+    cmake -D CMAKE_TOOLCHAIN_FILE=../3rdparty/android-cmake/android.toolchain.cmake \
+          -D CMAKE_BUILD_TYPE=<configuration> \
+          -D ANDROID_NDK=<ndk path> \
+          -D ANDROID_NATIVE_API_LEVEL=<api level> \
+          -D ANDROID_ABI=<abi>
           ..
     make
 
