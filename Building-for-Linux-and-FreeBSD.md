@@ -19,7 +19,7 @@ This will cause the build to generate 32-bit binaries regardless of if you are u
 
 ## Cross-compiling
 
-To cross-compile for a system other than your own, you would pass an appropriate toolchain file to the cmake command line. As an example, [linux-arm.cmake] is the toolchain file used to build for arm in this project's travis builds. To tell cmake which toolchain file to use, you pass [`CMAKE_TOOLCHAIN_FILE`] to the cmake command:
+To cross-compile for a system other than your own, you would pass an appropriate toolchain file to the cmake command line. As an example, [linux-arm.cmake] is a toolchain file that was once used to build for arm in this project's travis builds. To tell cmake which toolchain file to use, you pass [`CMAKE_TOOLCHAIN_FILE`] to the cmake command:
 
     cmake -D CMAKE_TOOLCHAIN_FILE=<path> ..
 
