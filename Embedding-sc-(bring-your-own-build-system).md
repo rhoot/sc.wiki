@@ -19,7 +19,7 @@ Unfortunately the assembler that ships with Visual Studio isn't quite as feature
 * First, enable MASM support for the Visual Studio project that will contain the **sc** source files. To do so in Visual Studio, open the *Build Customizations* dialog through the project's context menu (VS2013+: [🖼][VS2013+]; VS2012-: [🖼][VS2012-]), tick the checkbox for masm, and click OK. [🖼][popup]
 * Add **src/sc.c**, **src/asm/jump_masm.asm**, and **src/asm/make_masm.asm** to your project, and ensure all of them are being compiled.
 * Ensure **src/sc.c** can find **include/sc.h** through `#include`.
-* For 32-bit Windows, make sure the symbol `SC_WIN32` is defined for the two **.asm** files. For 64-bit Windows, the symbol should instead be `SC_WIN64`. In Visual Studio this is done through the properties window for either the project or the individual files. [🖼][defines]
+* For 32-bit Windows, make sure the symbol `SC_WIN32` is defined for the two **.asm** files. For 64-bit Windows, the symbol should instead be `SC_WIN64`. In Visual Studio this is done through the properties window for either the project or the individual files. Take special note to put it under the *Microsoft Macro Assembler* section, not *C/C++*. [🖼][defines]
 
 That should be it. If you are using a project generation system, you may have to figure out how to do these steps on your own. If you do however, I would be happy to hear how you did it so it can be documented!
 
