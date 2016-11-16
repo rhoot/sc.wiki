@@ -13,5 +13,5 @@ Build instructions:
 Tutorials:
 * [[Tutorial (using cmake)]]
 
-[coroutine] https://en.wikipedia.org/wiki/Coroutine           "Wikipedia: Coroutine"
-[README]    https://github.com/rhoot/sc/blob/master/README.md "sc: README"
+[coroutine]: https://en.wikipedia.org/wiki/Coroutine           "Wikipedia: Coroutine"
+[README]:    https://github.com/rhoot/sc/blob/master/README.md "sc: README"
