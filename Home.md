@@ -4,3 +4,4 @@ Build instructions:
 * [[Building for Linux and FreeBSD]]
 * [[Building for OSX]]
 * [[Building for Windows]]
+* [[Embedding sc (bring your own build system)]]
