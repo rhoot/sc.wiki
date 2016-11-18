@@ -13,7 +13,7 @@ A multitude of platforms are supported (see the [README] for a complete up-to-da
 
 ### Tutorials
 
-* [[Tutorial (using cmake)]]
+* [[Project setup tutorial (using cmake)]]
 
 [coroutine]: https://en.wikipedia.org/wiki/Coroutine           "Wikipedia: Coroutine"
 [README]:    https://github.com/rhoot/sc/blob/master/README.md "sc: README"
