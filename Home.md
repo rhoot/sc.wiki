@@ -2,7 +2,8 @@
 
 A multitude of platforms are supported (see the [README] for a complete up-to-date table).
 
-Build instructions:
+### Build instructions
+
 * [[Building for Android]]
 * [[Building for iOS]]
 * [[Building for Linux and FreeBSD]]
@@ -10,7 +11,8 @@ Build instructions:
 * [[Building for Windows]]
 * [[Embedding sc (bring your own build system)]]
 
-Tutorials:
+### Tutorials
+
 * [[Tutorial (using cmake)]]
 
 [coroutine]: https://en.wikipedia.org/wiki/Coroutine           "Wikipedia: Coroutine"
